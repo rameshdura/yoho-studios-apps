@@ -19,7 +19,7 @@ This repository is the public distribution catalog. Keep source code in the app'
 - Tags are product-scoped: `<app-id>-v<version>`.
 - Installer names include the product and version.
 - Use direct, version-pinned links in product guides and catalog entries:
-  `https://github.com/rameshdura/yoho-studio-apps/releases/download/<tag>/<asset-filename>`
+  `https://github.com/rameshdura/yoho-studios-apps/releases/download/<tag>/<asset-filename>`
 - Avoid a repository-wide `/releases/latest/download/` link when multiple apps share this repository; the latest release may belong to another app.
 - Attach binaries to Releases rather than committing them under `apps/`.
 

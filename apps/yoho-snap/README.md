@@ -4,7 +4,7 @@ A native macOS window manager for snapping windows into editable zones and profi
 
 ## Download
 
-[Download YOHO Snap 1.0 for macOS](https://github.com/rameshdura/yoho-studio-apps/releases/download/yoho-snap-v1.0/Yoho-Snap-1.0.dmg)
+[Download YOHO Snap 1.0 for macOS](https://github.com/rameshdura/yoho-studios-apps/releases/download/yoho-snap-v1.0/Yoho-Snap-1.0.dmg)
 
 The disk image is Developer ID signed and notarized by Apple.
 
@@ -28,4 +28,4 @@ YOHO Snap uses macOS Accessibility APIs to detect and move windows in response t
 
 ## Release notes
 
-See the [YOHO Snap 1.0 release](https://github.com/rameshdura/yoho-studio-apps/releases/tag/yoho-snap-v1.0).
+See the [YOHO Snap 1.0 release](https://github.com/rameshdura/yoho-studios-apps/releases/tag/yoho-snap-v1.0).

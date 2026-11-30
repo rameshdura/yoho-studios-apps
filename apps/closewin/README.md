@@ -4,7 +4,7 @@ Keep Close, Minimize, and Maximize / Zoom window controls close to your pointer.
 
 ## Download
 
-[Download CloseWin 1.0 for Mac](https://github.com/rameshdura/yoho-studio-apps/releases/download/closewin-v1.0/CloseWin-1.0-universal-2026-10-16.dmg)
+[Download CloseWin 1.0 for Mac](https://github.com/rameshdura/yoho-studios-apps/releases/download/closewin-v1.0/CloseWin-1.0-universal-2026-10-16.dmg)
 
 The universal app supports both Apple silicon and Intel Macs. The disk image is Developer ID signed and notarized by Apple.
 
@@ -29,4 +29,4 @@ CloseWin uses macOS Accessibility APIs to register its global shortcut and contr
 
 ## Release notes
 
-See the [CloseWin 1.0 release](https://github.com/rameshdura/yoho-studio-apps/releases/tag/closewin-v1.0).
+See the [CloseWin 1.0 release](https://github.com/rameshdura/yoho-studios-apps/releases/tag/closewin-v1.0).

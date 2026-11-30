@@ -10,12 +10,12 @@
       "minimumOSVersion": "15.0",
       "version": "1.0",
       "releaseTag": "yoho-snap-v1.0",
-      "releaseURL": "https://github.com/rameshdura/yoho-studio-apps/releases/tag/yoho-snap-v1.0",
+      "releaseURL": "https://github.com/rameshdura/yoho-studios-apps/releases/tag/yoho-snap-v1.0",
       "assets": [
         {
           "name": "Yoho-Snap-1.0.dmg",
           "platform": "macOS",
-          "url": "https://github.com/rameshdura/yoho-studio-apps/releases/download/yoho-snap-v1.0/Yoho-Snap-1.0.dmg",
+          "url": "https://github.com/rameshdura/yoho-studios-apps/releases/download/yoho-snap-v1.0/Yoho-Snap-1.0.dmg",
           "notarized": true
         }
       ],
@@ -34,7 +34,7 @@
       "minimumOSVersion": "15.8",
       "version": "1.0",
       "releaseTag": "closewin-v1.0",
-      "releaseURL": "https://github.com/rameshdura/yoho-studio-apps/releases/tag/closewin-v1.0",
+      "releaseURL": "https://github.com/rameshdura/yoho-studios-apps/releases/tag/closewin-v1.0",
       "assets": [
         {
           "name": "CloseWin-1.0-universal-2026-10-16.dmg",
@@ -43,7 +43,7 @@
             "arm64",
             "x86_64"
           ],
-          "url": "https://github.com/rameshdura/yoho-studio-apps/releases/download/closewin-v1.0/CloseWin-1.0-universal-2026-10-16.dmg",
+          "url": "https://github.com/rameshdura/yoho-studios-apps/releases/download/closewin-v1.0/CloseWin-1.0-universal-2026-10-16.dmg",
           "notarized": true
         }
       ],
