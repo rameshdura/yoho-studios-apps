@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "yoho-snap",
+      "name": "YOHO Snap",
+      "platforms": ["macOS"],
+      "minimumOSVersion": "15.0",
+      "version": "1.0",
+      "releaseTag": "yoho-snap-v1.0",
+      "releaseURL": "https://github.com/rameshdura/yoho-studio-apps/releases/tag/yoho-snap-v1.0",
+      "assets": [
+        {
+          "name": "Yoho-Snap-1.0.dmg",
+          "platform": "macOS",
+          "url": "https://github.com/rameshdura/yoho-studio-apps/releases/download/yoho-snap-v1.0/Yoho-Snap-1.0.dmg",
+          "notarized": true
+        }
+      ],
+      "guide": "apps/yoho-snap/README.md"
+    }
+  ]
+}

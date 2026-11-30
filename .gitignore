@@ -1,0 +1,14 @@
+.DS_Store
+*.dmg
+*.pkg
+*.zip
+*.app
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile
