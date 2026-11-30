@@ -4,7 +4,9 @@
     {
       "id": "yoho-snap",
       "name": "YOHO Snap",
-      "platforms": ["macOS"],
+      "platforms": [
+        "macOS"
+      ],
       "minimumOSVersion": "15.0",
       "version": "1.0",
       "releaseTag": "yoho-snap-v1.0",
@@ -18,6 +20,34 @@
         }
       ],
       "guide": "apps/yoho-snap/README.md"
+    },
+    {
+      "id": "closewin",
+      "name": "CloseWin",
+      "platforms": [
+        "macOS"
+      ],
+      "architectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "minimumOSVersion": "15.8",
+      "version": "1.0",
+      "releaseTag": "closewin-v1.0",
+      "releaseURL": "https://github.com/rameshdura/yoho-studio-apps/releases/tag/closewin-v1.0",
+      "assets": [
+        {
+          "name": "CloseWin-1.0-universal-2026-10-16.dmg",
+          "platform": "macOS",
+          "architectures": [
+            "arm64",
+            "x86_64"
+          ],
+          "url": "https://github.com/rameshdura/yoho-studio-apps/releases/download/closewin-v1.0/CloseWin-1.0-universal-2026-10-16.dmg",
+          "notarized": true
+        }
+      ],
+      "guide": "apps/closewin/README.md"
     }
   ]
 }
