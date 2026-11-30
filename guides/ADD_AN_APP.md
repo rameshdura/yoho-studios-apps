@@ -1,6 +1,6 @@
 # Add an app to the catalog
 
-Use this checklist when Yoho Studio publishes another app.
+Use this checklist when Yoho Studios publishes another app.
 
 ## 1. Choose a stable app ID
 

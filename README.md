@@ -1,6 +1,6 @@
-# Yoho Studio Apps
+# Yoho Studios Apps
 
-Official downloads, product guides, and release notes for apps from Yoho Studio.
+Official downloads, product guides, and release notes for apps from Yoho Studios.
 
 ## Apps
 
